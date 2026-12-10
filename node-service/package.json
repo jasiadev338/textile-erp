@@ -1,0 +1,15 @@
+{
+  "name": "textile-erp-realtime",
+  "version": "1.0.0",
+  "description": "Socket.IO fan-out for Textile ERP. Laravel is the only writer of business data; this service only relays events to browsers.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  }
+}
